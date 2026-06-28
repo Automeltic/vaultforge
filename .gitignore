@@ -1,0 +1,8 @@
+node_modules/
+*.vaultforge-vault.json
+vaultforge-vault.json
+.env
+.env.local
+*.log
+dist/
+.DS_Store
